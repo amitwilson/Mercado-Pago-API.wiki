@@ -1,1 +1,1 @@
-![Mercado-Pago-API-token](https://imgur.com/yZahXV7)
+.
